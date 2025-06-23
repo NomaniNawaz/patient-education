@@ -59,6 +59,9 @@ open up localhost:
 - Pinecone
 
 
+![image alt](https://github.com/revanthnaidu24/revanthnaidu24-END_TO_END_CHAT_BOT_MEDICAL/blob/4b0d99e1a7413f2cbafbd132422967f2793e9986/Screenshot%202025-06-23%20120413.png)
+
+
 # AWS-CICD-Deployment-with-Github-Actions
 
 ## 1. Login to AWS console.
